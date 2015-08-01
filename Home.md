@@ -6,7 +6,12 @@ utfa.py is a Python script which analyses files or web pages into counts of all 
 
 I hope it will be useful for you.  Please let me know of any problems or suggestions for improving the script.  
 
-John  
+John
+
+Release history
+---------------
+
+2015-08-01 v1.0
 
 **Description**
 
