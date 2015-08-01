@@ -20,4 +20,4 @@ The utility is described with examples in the project help page `README.md`.  Ad
 
   * support for UTF-16 and UTF-32
   * word count and other text file analysis (e.g. part of speech)
-  * option to omit rows from the lower 128 characters where no characters are present in data
+  * option to omit rows from the lower 128 characters where no characters are in each 16 byte segment
