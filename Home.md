@@ -8,8 +8,7 @@ I hope it will be useful for you.  Please let me know of any problems or suggest
 
 John
 
-Release history
----------------
+**Release history**
 
 2015-08-01 v1.0
 
