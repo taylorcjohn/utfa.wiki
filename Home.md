@@ -18,7 +18,8 @@ The utility is described with examples in the project help page `README.md`.  Ad
 
 **Future possible modifications**
  
-  * support for UTF-16 and UTF-32
   * test on other platforms than OS X
+  * option to omit rows from the lower 128 characters where no characters are in each 16 byte segment 
+  * support for UTF-16 and UTF-32
   * word count and other text file analysis (e.g. part of speech)
-  * option to omit rows from the lower 128 characters where no characters are in each 16 byte segment
+ 
