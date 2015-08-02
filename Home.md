@@ -17,7 +17,8 @@ John
 The utility is described with examples in the project help page `README.md`.  Additional description is provided in the PDF file `utfa.pdf`.
 
 **Future possible modifications**
-
+ 
   * support for UTF-16 and UTF-32
+  * test on other platforms than OS X
   * word count and other text file analysis (e.g. part of speech)
   * option to omit rows from the lower 128 characters where no characters are in each 16 byte segment
